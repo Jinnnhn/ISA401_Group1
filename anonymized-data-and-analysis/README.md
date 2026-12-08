@@ -7,6 +7,7 @@ This directory contains aggregate study results. The formative survey informed d
 - [Formative survey aggregate workbook](Formative_Needs_Survey_Aggregates.xlsx)
 - [Post-task aggregate workbook](Post_Task_Questionnaire_Aggregates.xlsx)
 - [Public English analysis report](SpaceMate_Data_Analysis_Report_Public.docx)
+- [De-identified excerpts from all six interviews](SpaceMate_Interview_Excerpts_All_Six_Deidentified.docx)
 
 The spreadsheets report counts by question or response option. The report includes quantitative results and synthesised qualitative themes.
 
