@@ -2,6 +2,14 @@
 
 This directory contains aggregate study results. The formative survey informed design and retained 14 eligible responses from 16 submissions. The single-prototype evaluation retained 13 of 14 post-task questionnaires with explicit participation consent. Six interviews informed the qualitative interpretation. These are descriptive findings from a small convenience sample.
 
+## Downloadable files
+
+- [Formative survey aggregate workbook](Formative_Needs_Survey_Aggregates.xlsx)
+- [Post-task aggregate workbook](Post_Task_Questionnaire_Aggregates.xlsx)
+- [Public English analysis report](SpaceMate_Data_Analysis_Report_Public.docx)
+
+The spreadsheets report counts by question or response option. The report includes quantitative results and synthesised qualitative themes.
+
 ## Formative survey
 
 Multiple-choice percentages are based on 14 eligible respondents.
