@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "name": "Woodland Apartment",
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living room",
+      "x": -1.5,
+      "z": -0.3,
+      "w": 5.8,
+      "d": 4.2,
+      "color": "#e7ddc9"
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "x": 3.4,
+      "z": 1,
+      "w": 3.8,
+      "d": 3.8,
+      "color": "#e9dfd3"
+    },
+    {
+      "id": "study",
+      "name": "Study",
+      "x": -0.1,
+      "z": 3.2,
+      "w": 3,
+      "d": 2.6,
+      "color": "#dddcc9"
+    }
+  ],
+  "items": [
+    {
+      "id": "sofa",
+      "roomId": "living",
+      "kind": "sofa",
+      "name": "Leather and wood sofa",
+      "w": 2.73,
+      "d": 0.93,
+      "h": 1.12,
+      "color": "#8eaa99",
+      "x": -2.75,
+      "z": 1.27,
+      "rotation": 180,
+      "locked": true
+    },
+    {
+      "id": "table",
+      "roomId": "living",
+      "kind": "table",
+      "name": "Oval coffee table",
+      "w": 1.2,
+      "d": 0.7,
+      "h": 0.4,
+      "color": "#bc9470",
+      "x": -2.75,
+      "z": 0.3,
+      "rotation": 0,
+      "locked": false
+    },
+    {
+      "id": "chair",
+      "roomId": "living",
+      "kind": "chair",
+      "name": "Chair",
+      "w": 0.83,
+      "d": 0.57,
+      "h": 0.69,
+      "color": "#c9a07f",
+      "x": -1.65,
+      "z": 0.3,
+      "rotation": 270,
+      "locked": false
+    },
+    {
+      "id": "cabinet",
+      "roomId": "living",
+      "kind": "cabinet",
+      "name": "Sideboard",
+      "w": 1.6,
+      "d": 0.42,
+      "h": 0.68,
+      "color": "#b99a78",
+      "x": 1.129,
+      "z": 0.9,
+      "rotation": 270,
+      "locked": false
+    },
+    {
+      "id": "plant",
+      "roomId": "living",
+      "kind": "plant",
+      "name": "Plant",
+      "w": 0.48,
+      "d": 0.48,
+      "h": 1.25,
+      "color": "#7f9b70",
+      "x": 1,
+      "z": -1.9,
+      "rotation": 0,
+      "locked": false
+    },
+    {
+      "id": "bed",
+      "roomId": "bedroom",
+      "kind": "bed",
+      "name": "Bed",
+      "w": 1.8,
+      "d": 2.15,
+      "h": 1,
+      "color": "#e3d9c5",
+      "x": 3.4,
+      "z": 1.76,
+      "rotation": 180,
+      "locked": false
+    },
+    {
+      "id": "bed-cabinet",
+      "roomId": "bedroom",
+      "kind": "cabinet",
+      "name": "Sideboard",
+      "w": 1.6,
+      "d": 0.42,
+      "h": 0.68,
+      "color": "#b99a78",
+      "x": 3.75,
+      "z": -0.629,
+      "rotation": 0,
+      "locked": false
+    },
+    {
+      "id": "bed-plant",
+      "roomId": "bedroom",
+      "kind": "plant",
+      "name": "Plant",
+      "w": 0.48,
+      "d": 0.48,
+      "h": 1.25,
+      "color": "#7f9b70",
+      "x": 1.9,
+      "z": 2.55,
+      "rotation": 0,
+      "locked": false
+    },
+    {
+      "id": "desk",
+      "roomId": "study",
+      "kind": "desk",
+      "name": "Desk",
+      "w": 1.4,
+      "d": 0.65,
+      "h": 0.76,
+      "color": "#b38e68",
+      "x": 0,
+      "z": 4.11,
+      "rotation": 180,
+      "locked": false
+    },
+    {
+      "id": "desk-chair",
+      "roomId": "study",
+      "kind": "chair",
+      "name": "Chair",
+      "w": 0.83,
+      "d": 0.57,
+      "h": 0.69,
+      "color": "#c9a07f",
+      "x": 0,
+      "z": 3.15,
+      "rotation": 0,
+      "locked": false
+    },
+    {
+      "id": "study-cabinet",
+      "roomId": "study",
+      "kind": "cabinet",
+      "name": "Sideboard",
+      "w": 1.6,
+      "d": 0.42,
+      "h": 0.68,
+      "color": "#b99a78",
+      "x": 1.129,
+      "z": 3.6,
+      "rotation": 270,
+      "locked": false
+    },
+    {
+      "id": "study-plant",
+      "roomId": "study",
+      "kind": "plant",
+      "name": "Plant",
+      "w": 0.48,
+      "d": 0.48,
+      "h": 1.25,
+      "color": "#7f9b70",
+      "x": -1.1,
+      "z": 4,
+      "rotation": 0,
+      "locked": false
+    },
+    {
+      "id": "second-chair",
+      "roomId": "living",
+      "kind": "chair",
+      "name": "Chair",
+      "w": 0.83,
+      "d": 0.57,
+      "h": 0.69,
+      "color": "#c9a07f",
+      "x": 0,
+      "z": -1.5,
+      "rotation": 270,
+      "locked": false
+    }
+  ],
+  "doors": [
+    {
+      "id": "door-living",
+      "roomId": "living",
+      "wall": "west",
+      "offset": -1.2,
+      "width": 0.95,
+      "hinge": "left",
+      "inward": true,
+      "open": true
+    },
+    {
+      "id": "door-bed",
+      "roomId": "bedroom",
+      "wall": "west",
+      "offset": -0.8,
+      "width": 0.9,
+      "hinge": "left",
+      "inward": true,
+      "open": false
+    },
+    {
+      "id": "door-study",
+      "roomId": "study",
+      "wall": "north",
+      "offset": 0.7,
+      "width": 0.8,
+      "hinge": "right",
+      "inward": true,
+      "open": true
+    }
+  ],
+  "windows": [
+    {
+      "id": "window-living",
+      "roomId": "living",
+      "wall": "north",
+      "offset": -0.7,
+      "width": 2.8
+    },
+    {
+      "id": "window-bed",
+      "roomId": "bedroom",
+      "wall": "north",
+      "offset": 0,
+      "width": 1.6
+    },
+    {
+      "id": "window-bed-side",
+      "roomId": "bedroom",
+      "wall": "east",
+      "offset": 0,
+      "width": 1.1
+    },
+    {
+      "id": "window-study",
+      "roomId": "study",
+      "wall": "west",
+      "offset": 0,
+      "width": 1.2
+    }
+  ]
+}
